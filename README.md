@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Eaindray Oo
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Knowledge+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Software+Development+Learner;DevOps+%26+Cloud+Enthusiast" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=00BFA6&center=true&vCenter=true&width=750&lines=Knowledge+Engineering+Student;Exploring+Artificial+Intelligence;Building+Software+Solutions;Learning+DevOps+and+Cloud+Technologies" />
 </p>
 
 ### Third-Year Knowledge Engineering Student at UIT | AI Enthusiast | Software Development & DevOps
