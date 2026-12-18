@@ -1,5 +1,9 @@
 # 👋 Hi, I'm Eaindray Oo
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Knowledge+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Software+Development+Learner;DevOps+%26+Cloud+Enthusiast" />
+</p>
+
 ### Third-Year Knowledge Engineering Student at UIT | AI Enthusiast | Software Development & DevOps
 
 I'm a third-year **Knowledge Engineering student at the University of Information Technology (UIT), Myanmar**, alongside pursuing a **Bachelor of Computer Networks (Hons) from Liverpool John Moores University (LJMU), UK**. I also hold a **Higher Diploma in Infrastructure & Networks from Auston University (AU), Singapore**.
