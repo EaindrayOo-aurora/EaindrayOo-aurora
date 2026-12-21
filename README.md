@@ -19,13 +19,7 @@
 
 </div>
 
-Hello! I'm **Eaindray Oo**, a Knowledge Engineering student at the University of Information Technology, Myanmar.
-
-I hold a **Bachelor of Computer Networks (Hons) with First Class Honours** from Liverpool John Moores University, UK, and a **Higher Diploma in Infrastructure & Networks** from Auston University, Singapore.
-
-I'm passionate about building intelligent applications, exploring Artificial Intelligence and Machine Learning, and learning how software systems are developed, deployed, and maintained.
-
-I enjoy combining creativity with technical problem-solving to turn ideas into practical projects.
+Hello! I'm **Eaindray Oo**, a Knowledge Engineering student at UIT, Myanmar, and a First-Class Honours graduate in Computer Networks from LJMU, UK. I also hold a Higher Diploma in Infrastructure & Networks from Auston University, Singapore. Passionate about AI, Machine Learning, and software development, I enjoy turning creative ideas into practical solutions.
 
 ---
 
