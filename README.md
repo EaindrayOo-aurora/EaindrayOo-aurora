@@ -19,21 +19,21 @@
 
 ## ୨୧ A little introduction
 
-Hello! I'm **Eaindray Oo**, a third-year Knowledge Engineering student at the **University of Information Technology (UIT), Myanmar**, interested in building intelligent systems and exploring how technology can solve real-world problems.
+Hello! I'm **Eaindray Oo**, a third-year **Knowledge Engineering student at the University of Information Technology (UIT), Myanmar**, with a strong interest in Artificial Intelligence and building intelligent systems that address real-world problems.
 
-Alongside my studies at UIT, I am pursuing a **Bachelor of Computer Networks (Hons) from Liverpool John Moores University (LJMU), UK**. I have also completed a **Higher Diploma in Infrastructure & Networks from Auston University, Singapore**.
+Alongside my studies at UIT, I have completed a **Bachelor of Computer Networks (Hons) from Liverpool John Moores University (LJMU), UK**, graduating with **First Class Honours**. I have also successfully completed a **Higher Diploma in Infrastructure & Networks at Auston University, Singapore**.
 
-My interests lie at the intersection of Artificial Intelligence, Machine Learning, Software Development and DevOps. I enjoy experimenting with new technologies, understanding the logic behind systems and developing practical solutions through hands-on projects.
+My interests span **Artificial Intelligence, Machine Learning, Software Development, and DevOps**. I enjoy exploring new technologies, understanding the logic behind complex systems, and turning ideas into practical solutions through hands-on projects.
 
-I'm particularly curious about how intelligent applications are created and how modern software is deployed, automated and maintained.
+I'm particularly interested in how intelligent applications are developed and how modern software systems are built, deployed, automated, and maintained. I believe in continuous learning and enjoy challenging myself to explore different areas of technology.
 
 ## ୨୧ My academic journey
 
-| Institution                                             | Qualification                                                     |
-| ------------------------------------------------------- | ----------------------------------------------------------------- |
+| Institution | Qualification |
+|---|---|
 | **University of Information Technology (UIT), Myanmar** | Bachelor of Computer Science – Knowledge Engineering (Third Year) |
-| **Liverpool John Moores University (LJMU), UK**         | Bachelor of Computer Networks (Hons)                              |
-| **Auston University, Singapore**                        | Higher Diploma (HD) in Infrastructure & Networks – Completed      |
+| **Liverpool John Moores University (LJMU), UK** | Bachelor of Computer Networks (Hons) – First Class Honours |
+| **Auston University, Singapore** | Higher Diploma in Infrastructure & Networks – Completed |
 
 ## ୨୧ Beyond the classroom
 
