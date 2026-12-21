@@ -1,154 +1,125 @@
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:800040,100:FF1493&height=230&section=header&text=EAINDRAY%20OO&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Creating%20With%20Logic%2C%20Dreaming%20With%20AI.&descSize=17&descAlignY=60&animation=fadeIn" width="100%" />
-</p>
+# Eaindray Oo
+### Creating With Logic, Dreaming With AI.
 
-<h1 align="center">Creating With Logic, Dreaming With AI.</h1>
+**Knowledge Engineering Student | AI & Machine Learning Enthusiast | Software Developer | DevOps Learner**
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=19&pause=1200&color=FF1493&center=true&vCenter=true&width=750&lines=Knowledge+Engineering+Student;Artificial+Intelligence+Enthusiast;Exploring+Machine+Learning;Building+Software+Solutions;Learning+DevOps+%26+Cloud+Technologies" />
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/AI%20%26%20ML-FF1493?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Software%20Development-000000?style=flat-square&logo=github&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/DevOps-FF1493?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Cloud%20%26%20Infrastructure-000000?style=flat-square&logo=linux&logoColor=FF1493" />
-</p>
+[My Portfolio](YOUR_PORTFOLIO_URL) · [My CV](YOUR_CV_URL) · [GitHub](https://github.com/EaindrayOo-aurora)
 
 ---
 
-## ୨୧ A little introduction
+## ୨୧ About Me
 
-Hello! I'm **Eaindray Oo**, a third-year **Knowledge Engineering student at the University of Information Technology (UIT), Myanmar**, with a strong interest in Artificial Intelligence and building intelligent systems that address real-world problems.
+Hello! I'm **Eaindray Oo**, a third-year Knowledge Engineering student at the University of Information Technology (UIT), Myanmar.
 
-Alongside my studies at UIT, I have completed a **Bachelor of Computer Networks (Hons) from Liverpool John Moores University (LJMU), UK**, graduating with **First Class Honours**. I have also successfully completed a **Higher Diploma in Infrastructure & Networks at Auston University, Singapore**.
+I hold a **Bachelor of Computer Networks (Hons) from Liverpool John Moores University, UK, with First Class Honours**, and a **Higher Diploma in Infrastructure & Networks from Auston University, Singapore**.
 
-My interests span **Artificial Intelligence, Machine Learning, Software Development, and DevOps**. I enjoy exploring new technologies, understanding the logic behind complex systems, and turning ideas into practical solutions through hands-on projects.
+I'm passionate about Artificial Intelligence, Machine Learning, Software Development and DevOps. I enjoy exploring new technologies, solving technical problems and turning ideas into practical applications.
 
-I'm particularly interested in how intelligent applications are developed and how modern software systems are built, deployed, automated, and maintained. I believe in continuous learning and enjoy challenging myself to explore different areas of technology.
+I'm particularly interested in developing intelligent systems and understanding how modern applications are built, deployed and maintained.
 
-## ୨୧ My academic journey
+## ୨୧ Academic Background
 
 | Institution | Qualification |
 |---|---|
-| **University of Information Technology (UIT), Myanmar** | Bachelor of Computer Science – Knowledge Engineering (Third Year) |
-| **Liverpool John Moores University (LJMU), UK** | Bachelor of Computer Networks (Hons) – First Class Honours |
-| **Auston University, Singapore** | Higher Diploma in Infrastructure & Networks – Completed |
+| University of Information Technology, Myanmar | B.C.Sc. – Knowledge Engineering (Third Year) |
+| Liverpool John Moores University, UK | Bachelor of Computer Networks (Hons) – First Class Honours |
+| Auston University, Singapore | Higher Diploma in Infrastructure & Networks – Distinction in All Subjects |
+| Auston College | Foundation Programme |
+| Wall Street English | Diploma in English |
 
-## ୨୧ Beyond the classroom
+## ୨୧ Experience
 
-**DevOps Intern | A Bank**
+**DevOps Intern — A Bank**
 
 *Duration: 3 Months*
 
-During my internship, I gained exposure to DevOps practices and infrastructure technologies while developing my understanding of modern application deployment workflows.
+- Gained practical exposure to DevOps practices and infrastructure technologies.
+- Worked with Linux environments and command-line operations.
+- Developed understanding of Docker and Kubernetes.
+- Explored Git-based workflows and application deployment practices.
 
-My technical learning and practical experience include:
-
-- Linux environments and command-line operations.
-- Docker and application containerization.
-- Kubernetes and container orchestration concepts.
-- Git and GitHub for version control.
-- Deployment workflows and DevOps practices.
-
-## ୨୧ My technical universe
+## ୨୧ Technical Skills
 
 **Programming Languages**
-
-<p>
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=FF1493" />
-</p>
+- Python
+- Java
+- PHP
+- JavaScript
 
 **Artificial Intelligence & Machine Learning**
-
-<p>
-<img src="https://img.shields.io/badge/Scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=FF1493" />
-</p>
-
+- Scikit-learn
+- Pandas
+- NumPy
 - Random Forest Classification
-- Data Preprocessing
-- Feature Engineering
-- Machine Learning Model Evaluation
+- Data Preprocessing and Feature Engineering
+- Model Evaluation
+
+**Web & Backend Development**
+- HTML5, CSS3
+- React and Vite
+- Spring Boot
+- MySQL
+- Prolog
 
 **DevOps & Infrastructure**
+- Linux
+- Docker
+- Kubernetes
+- Git and GitHub
+- Argo CD
 
-<p>
-<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&logo=kubernetes&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/Argo%20CD-000000?style=for-the-badge&logo=argo&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FF1493" />
-</p>
+**Embedded Systems**
+- Raspberry Pi 4
+- Microcontrollers
+- Embedded Systems
 
-**Development & Database**
-
-<p>
-<img src="https://img.shields.io/badge/Spring%20Boot-000000?style=for-the-badge&logo=springboot&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/Maven-000000?style=for-the-badge&logo=apachemaven&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FF1493" />
-<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=FF1493" />
-</p>
-
-## ୨୧ Selected creations
-
-A collection of projects that reflect my interests in intelligent systems, machine learning and modern software infrastructure.
+## ୨୧ Featured Projects
 
 ### 01. Siloura — AI-Based Fashion Recommendation System
 
 An AI-powered fashion recommendation system developed as my final-year project. It combines body shape classification using a Random Forest model with rule-based outfit recommendations through Prolog.
 
-**Technologies:** Python · PHP · MySQL · Prolog · Scikit-learn
+**Technologies:** Python, Scikit-learn, PHP, MySQL, Prolog
 
-### 02. Machine Learning — Body Shape Classification
+[View Source Code](https://github.com/EaindrayOo-aurora/siloura-final-project-LJMU-)
 
-A machine learning project focused on classifying female body shapes from body measurements. It involves data cleaning, feature engineering, model training and evaluation using classification algorithms.
+### 02. Body Shape Classification — Machine Learning
 
-**Technologies:** Python · Pandas · NumPy · Scikit-learn · Random Forest
+A machine learning project focused on classifying female body shapes using body measurements. It involves data cleaning, feature engineering, model training and performance evaluation.
 
-### 03. Spring PetClinic — Containerization & GitOps
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Random Forest
 
-A hands-on DevOps project using an existing Spring Boot application to explore containerization, Kubernetes deployment and GitOps workflows with Argo CD.
+[View Source Code](https://github.com/EaindrayOo-aurora/siloura-final-project-LJMU-Machine-Learning-)
 
-**Technologies:** Java · Spring Boot · Maven · Docker · Kubernetes · Argo CD
+### 03. Spring PetClinic — Kubernetes & GitOps
 
-## ୨୧ Currently exploring
+A hands-on DevOps project using a Spring Boot application to explore Docker containerization, Kubernetes deployment and GitOps workflows with Argo CD.
 
-- Artificial Intelligence and practical Machine Learning applications.
-- Computer Vision and intelligent systems.
-- Kubernetes administration and CKA-oriented practice.
-- Linux system administration and infrastructure.
-- CI/CD pipelines and deployment automation.
-- GitOps workflows using Argo CD.
-- Cloud technologies and DevOps engineering.
+**Technologies:** Java, Spring Boot, Maven, Docker, Kubernetes, Argo CD
 
-## ୨୧ My GitHub activity
+[Application Repository](https://github.com/EaindrayOo-aurora/spring-petclinic-)
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=EaindrayOo-aurora&show_icons=true&theme=radical&hide_border=true&title_color=FF1493&icon_color=FF69B4&text_color=F8EAF0&bg_color=000000" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EaindrayOo-aurora&layout=compact&theme=radical&hide_border=true&title_color=FF1493&text_color=F8EAF0&bg_color=000000" height="165" />
-</p>
+[GitOps Repository](https://github.com/EaindrayOo-aurora/spring-petclinic-gitops-K8s)
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=EaindrayOo-aurora&theme=radical&hide_border=true&ring=FF1493&fire=FF69B4&currStreakLabel=FF1493&background=000000" width="70%" />
-</p>
+## ୨୧ Currently Exploring
+
+- Computer Vision and Artificial Intelligence applications
+- Machine Learning and intelligent systems
+- Kubernetes administration and CKA preparation
+- Linux system administration
+- CI/CD pipelines and deployment automation
+- Cloud infrastructure and GitOps
+
+## ୨୧ GitHub Activity
+
+[Visit My GitHub](https://github.com/EaindrayOo-aurora)
 
 ---
 
-## ୨୧ Find me around the internet
+## ୨୧ Let's Connect
 
-<p align="center">
-  <a href="https://github.com/EaindrayOo-aurora">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF1493" />
-  </a>
-</p>
+- **GitHub:** https://github.com/EaindrayOo-aurora
+- **Portfolio:** YOUR_PORTFOLIO_URL
+- **CV:** YOUR_CV_URL
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1493,50:800040,100:000000&height=110&section=footer" width="100%" />
-</p>
-
+*Always learning, always building, always growing.* 🌷
