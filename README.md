@@ -6,9 +6,11 @@
 
 ### ♡ Knowledge Engineering Student · AI Enthusiast · Software Developer
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-D9A0B3?style=for-the-badge&logo=googlechrome&logoColor=593744)](YOUR_PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-D9A0B3?style=for-the-badge&logo=googlechrome&logoColor=593744)](https://eaindrayoo-aurora.github.io/eaindray-portfolio/)
+
 [![GitHub](https://img.shields.io/badge/GitHub-F5E6E8?style=for-the-badge&logo=github&logoColor=593744)](https://github.com/EaindrayOo-aurora)
-[![CV](https://img.shields.io/badge/My%20CV-CB91A6?style=for-the-badge&logo=readthedocs&logoColor=white)](YOUR_CV_URL)
+
+[![CV](https://img.shields.io/badge/My%20CV-CB91A6?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/EaindrayOo-aurora/eaindray-portfolio/blob/main/EaindrayOo-CV.pdf)
 
 </div>
 
