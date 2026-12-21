@@ -1,125 +1,198 @@
-# Eaindray Oo
-### Creating With Logic, Dreaming With AI.
+<div align="center">
 
-**Knowledge Engineering Student | AI & Machine Learning Enthusiast | Software Developer | DevOps Learner**
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:F8E8E8,50:E8BFCB,100:C98FA5&text=Eaindray%20Oo&fontColor=593744&fontSize=65&fontAlignY=45&desc=Creating%20With%20Logic,%20Dreaming%20With%20AI&descAlignY=65&descSize=17" width="100%"/>
 
-[My Portfolio](YOUR_PORTFOLIO_URL) · [My CV](YOUR_CV_URL) · [GitHub](https://github.com/EaindrayOo-aurora)
+<br/>
+
+### ♡ Knowledge Engineering Student · AI Enthusiast · Software Developer
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-D9A0B3?style=for-the-badge&logo=googlechrome&logoColor=593744)](YOUR_PORTFOLIO_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-F5E6E8?style=for-the-badge&logo=github&logoColor=593744)](https://github.com/EaindrayOo-aurora)
+[![CV](https://img.shields.io/badge/My%20CV-CB91A6?style=for-the-badge&logo=readthedocs&logoColor=white)](YOUR_CV_URL)
+
+</div>
 
 ---
 
-## ୨୧ About Me
+<div align="center">
 
-Hello! I'm **Eaindray Oo**, a third-year Knowledge Engineering student at the University of Information Technology (UIT), Myanmar.
+## ୨୧ ABOUT ME
 
-I hold a **Bachelor of Computer Networks (Hons) from Liverpool John Moores University, UK, with First Class Honours**, and a **Higher Diploma in Infrastructure & Networks from Auston University, Singapore**.
+</div>
 
-I'm passionate about Artificial Intelligence, Machine Learning, Software Development and DevOps. I enjoy exploring new technologies, solving technical problems and turning ideas into practical applications.
+Hello! I'm **Eaindray Oo**, a Knowledge Engineering student at the University of Information Technology, Myanmar.
 
-I'm particularly interested in developing intelligent systems and understanding how modern applications are built, deployed and maintained.
+I hold a **Bachelor of Computer Networks (Hons) with First Class Honours** from Liverpool John Moores University, UK, and a **Higher Diploma in Infrastructure & Networks** from Auston University, Singapore.
 
-## ୨୧ Academic Background
+I'm passionate about building intelligent applications, exploring Artificial Intelligence and Machine Learning, and learning how software systems are developed, deployed, and maintained.
 
-| Institution | Qualification |
-|---|---|
-| University of Information Technology, Myanmar | B.C.Sc. – Knowledge Engineering (Third Year) |
-| Liverpool John Moores University, UK | Bachelor of Computer Networks (Hons) – First Class Honours |
-| Auston University, Singapore | Higher Diploma in Infrastructure & Networks – Distinction in All Subjects |
-| Auston College | Foundation Programme |
-| Wall Street English | Diploma in English |
+I enjoy combining creativity with technical problem-solving to turn ideas into practical projects.
 
-## ୨୧ Experience
+---
+
+<div align="center">
+
+## ୨୧ EDUCATION
+
+| Qualification | Institution |
+|:---|:---|
+| B.C.Sc. – Knowledge Engineering | University of Information Technology, Myanmar |
+| Bachelor of Computer Networks (Hons) – First Class Honours | Liverpool John Moores University, UK |
+| Higher Diploma in Infrastructure & Networks – All Distinctions | Auston University, Singapore |
+| Foundation Programme | Auston College |
+| Diploma in English | Wall Street English |
+
+## ୨୧ EXPERIENCE
 
 **DevOps Intern — A Bank**
 
-*Duration: 3 Months*
+*3 Months*
 
-- Gained practical exposure to DevOps practices and infrastructure technologies.
-- Worked with Linux environments and command-line operations.
-- Developed understanding of Docker and Kubernetes.
-- Explored Git-based workflows and application deployment practices.
-
-## ୨୧ Technical Skills
-
-**Programming Languages**
-- Python
-- Java
-- PHP
-- JavaScript
-
-**Artificial Intelligence & Machine Learning**
-- Scikit-learn
-- Pandas
-- NumPy
-- Random Forest Classification
-- Data Preprocessing and Feature Engineering
-- Model Evaluation
-
-**Web & Backend Development**
-- HTML5, CSS3
-- React and Vite
-- Spring Boot
-- MySQL
-- Prolog
-
-**DevOps & Infrastructure**
-- Linux
-- Docker
-- Kubernetes
-- Git and GitHub
-- Argo CD
-
-**Embedded Systems**
-- Raspberry Pi 4
-- Microcontrollers
-- Embedded Systems
-
-## ୨୧ Featured Projects
-
-### 01. Siloura — AI-Based Fashion Recommendation System
-
-An AI-powered fashion recommendation system developed as my final-year project. It combines body shape classification using a Random Forest model with rule-based outfit recommendations through Prolog.
-
-**Technologies:** Python, Scikit-learn, PHP, MySQL, Prolog
-
-[View Source Code](https://github.com/EaindrayOo-aurora/siloura-final-project-LJMU-)
-
-### 02. Body Shape Classification — Machine Learning
-
-A machine learning project focused on classifying female body shapes using body measurements. It involves data cleaning, feature engineering, model training and performance evaluation.
-
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Random Forest
-
-[View Source Code](https://github.com/EaindrayOo-aurora/siloura-final-project-LJMU-Machine-Learning-)
-
-### 03. Spring PetClinic — Kubernetes & GitOps
-
-A hands-on DevOps project using a Spring Boot application to explore Docker containerization, Kubernetes deployment and GitOps workflows with Argo CD.
-
-**Technologies:** Java, Spring Boot, Maven, Docker, Kubernetes, Argo CD
-
-[Application Repository](https://github.com/EaindrayOo-aurora/spring-petclinic-)
-
-[GitOps Repository](https://github.com/EaindrayOo-aurora/spring-petclinic-gitops-K8s)
-
-## ୨୧ Currently Exploring
-
-- Computer Vision and Artificial Intelligence applications
-- Machine Learning and intelligent systems
-- Kubernetes administration and CKA preparation
-- Linux system administration
-- CI/CD pipelines and deployment automation
-- Cloud infrastructure and GitOps
-
-## ୨୧ GitHub Activity
-
-[Visit My GitHub](https://github.com/EaindrayOo-aurora)
+Explored DevOps practices, Linux environments, containerization, Kubernetes, and application deployment workflows.
 
 ---
 
-## ୨୧ Let's Connect
+## ୨୧ TECHNOLOGIES & TOOLS
 
-- **GitHub:** https://github.com/EaindrayOo-aurora
-- **Portfolio:** YOUR_PORTFOLIO_URL
-- **CV:** YOUR_CV_URL
+### Programming Languages
 
-*Always learning, always building, always growing.* 🌷
+<img src="https://skillicons.dev/icons?i=python,java,php,js&theme=light" />
+
+### AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=python,opencv&theme=light" />
+
+`Scikit-learn` · `Pandas` · `NumPy` · `Random Forest` · `Feature Engineering`
+
+### Web & Backend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,spring,mysql&theme=light" />
+
+### DevOps & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,github,ansible&theme=light" />
+
+### Embedded Systems
+
+<img src="https://skillicons.dev/icons?i=raspberrypi&theme=light" />
+
+`Raspberry Pi 4` · `Microcontrollers` · `Embedded Systems`
+
+---
+
+## ୨୧ FEATURED PROJECTS
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">01. Siloura</h3>
+
+<p align="center">
+AI-Based Fashion Recommendation System
+</p>
+
+An intelligent fashion recommendation system combining Random Forest body-shape classification with Prolog-based outfit recommendations.
+
+**Tech Stack**
+
+`Python` `Scikit-learn` `PHP` `MySQL` `Prolog`
+
+<p align="center">
+<a href="https://github.com/EaindrayOo-aurora/siloura-final-project-LJMU-">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-CB91A6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">02. Body Shape Classification</h3>
+
+<p align="center">
+Machine Learning Project
+</p>
+
+A classification project using body measurements, data preprocessing, feature engineering, model training, and evaluation.
+
+**Tech Stack**
+
+`Python` `Pandas` `NumPy` `Scikit-learn`
+
+<p align="center">
+<a href="https://github.com/EaindrayOo-aurora/siloura-final-project-LJMU-Machine-Learning-">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-CB91A6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">03. Spring PetClinic</h3>
+
+<p align="center">
+Kubernetes & GitOps
+</p>
+
+A hands-on DevOps project involving Docker containerization, Kubernetes deployment, and Argo CD GitOps workflows.
+
+**Tech Stack**
+
+`Java` `Spring Boot` `Docker` `Kubernetes` `Argo CD`
+
+<p align="center">
+<a href="https://github.com/EaindrayOo-aurora/spring-petclinic-">
+<img src="https://img.shields.io/badge/SOURCE%20CODE-CB91A6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/EaindrayOo-aurora/spring-petclinic-gitops-K8s">
+<img src="https://img.shields.io/badge/GITOPS-CB91A6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">04. Other Development Projects</h3>
+
+<p align="center">
+Software & Embedded Systems
+</p>
+
+Additional work includes an AI face recognition system using Raspberry Pi 4, a logistics website, and frontend development projects.
+
+**Technologies**
+
+`Python` `Raspberry Pi` `HTML` `PHP` `JavaScript`
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## ୨୧ CURRENTLY EXPLORING
+
+`Computer Vision` · `Deep Learning` · `Kubernetes` · `Linux` · `CI/CD` · `Cloud Infrastructure`
+
+<br/>
+
+## ୨୧ GITHUB STATISTICS
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=EaindrayOo-aurora&show_icons=true&hide_border=true&bg_color=FFF8F5&title_color=9B526D&icon_color=D99AAF&text_color=593744&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EaindrayOo-aurora&layout=compact&hide_border=true&bg_color=FFF8F5&title_color=9B526D&text_color=593744" />
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:C98FA5,100:F8E8E8&section=footer" width="100%"/>
+
+**♡ Always learning, always building, always growing.**
+
+</div>
